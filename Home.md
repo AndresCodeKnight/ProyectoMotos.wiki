@@ -2,7 +2,7 @@
 Este proyecto es una aplicación para gestionar parqueadero de motos
 ### Componentes tecnicos
 * lenguaje java
-* JDK 26*
+* JDK 26
 * Interfaz SWING
 
 
